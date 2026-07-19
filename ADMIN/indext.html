@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Pelanggan</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="#infoKendaraan">Info Kendaraan</a></li>
+      <li><a href="#pesanService">Pesan Service</a></li>
+      <li><a href="#statusPesanan">Status Pesanan</a></li>
+      <li><a href="#produk">Info Produk</a></li>
+      <li><a href="#mekanik">Info Mekanik</a></li>
+      <li><a href="#penilaian">Penilaian</a></li>
+    </ul>
+  </nav>
+
+  <section id="infoKendaraan">
+    <h1>Informasi Kendaraan</h1>
+    <p>Detail kendaraan pelanggan ditampilkan di sini.</p>
+  </section>
+
+  <section id="pesanService">
+    <h2>Form Pesan Service</h2>
+    <form id="formService">
+      <input type="text" id="namaPelanggan" placeholder="Nama Lengkap">
+      <input type="text" id="jenisKendaraan" placeholder="Jenis Kendaraan">
+      <input type="text" id="keluhan" placeholder="Keluhan">
+      <button type="submit">Kirim Pesanan</button>
+    </form>
+  </section>
+
+  <script src="pelanggan.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul {
+  display: flex;
+  gap: 1rem;
+  background: #333;
+  padding: 1rem;
+  list-style: none;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+section {
+  padding: 1rem;
+  background-color: white;
+  margin: 1rem;
+  border-radius: 5px;
+}
+
+table, th, td {
+  border: 1px solid #ccc;
+  border-collapse: collapse;
+  padding: 0.5rem;
+  margin-top: 1rem;
+}
+
+form input, form button {
+  margin: 0.5rem;
+  padding: 0.5rem;
+  display: block;
+}
+
+.login-container {
+  max-width: 300px;
+  margin: 100px auto;
+  background: white;
+  padding: 2rem;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  border-radius: 5px;
+}

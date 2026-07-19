@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>CRUD Batu Gunting Kertas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Permainan Batu Gunting Kertas (CRUD)</h2>
+  
+  <select id="playerChoice">
+    <option value="batu">Batu</option>
+    <option value="gunting">Gunting</option>
+    <option value="kertas">Kertas</option>
+  </select>
+  <button onclick="playGame()">Mainkan</button>
+
+  <div class="history">
+    <h3>Histori Permainan:</h3>
+    <ul id="historyList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
